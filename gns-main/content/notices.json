@@ -1,0 +1,22 @@
+[
+  {
+    "id": "admissions-open",
+    "date": "2026-12-04",
+    "title": "Admissions open for session 2027–28",
+    "body": "Admissions are open from Nursery to Class XII for session 2027–28. Collect the enquiry form from the school office or apply online. You can also book a campus visit.",
+    "category": "Admissions",
+    "pinned": true,
+    "link": "/admissions",
+    "titleHi": "सत्र 2027–28 के लिए प्रवेश शुरू",
+    "bodyHi": "सत्र 2027–28 के लिए नर्सरी से कक्षा 12 तक प्रवेश शुरू हैं। स्कूल कार्यालय से पूछताछ फॉर्म लें या ऑनलाइन आवेदन करें। आप स्कूल देखने का समय भी बुक कर सकते हैं।"
+  },
+  {
+    "id": "calendar-2026",
+    "date": "2026-03-25",
+    "title": "Academic calendar 2026–27 published",
+    "body": "Tentative dates for assessments, holidays and celebrations for the new session are now available. Official circulars will confirm each date.",
+    "category": "Academic",
+    "pinned": false,
+    "link": "/calendar"
+  }
+]

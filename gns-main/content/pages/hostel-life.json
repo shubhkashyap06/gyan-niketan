@@ -1,0 +1,79 @@
+{
+  "slug": "hostel-life",
+  "title": "Hostel Life",
+  "seoTitle": "Hostel Life — Gyan Niketan School, Patna",
+  "seoDescription": "Hostel facilities for Classes I to XII at Gyan Niketan School, Patna.",
+  "hero": {
+    "eyebrow": "Boarding",
+    "intro": "A safe, nurturing, and disciplined home away from home.",
+    "color": "purple"
+  },
+  "showInFooter": false,
+  "blocks": [
+    {
+      "type": "text",
+      "eyebrow": "Boarding",
+      "heading": "A home away from home",
+      "body": "Gyan Niketan provides excellent hostel facilities for students from Classes I to XII. Our boarding program is designed to foster independence, discipline, and a sense of community among students.\n\nUnder the careful guidance of experienced wardens and resident staff, students follow a structured daily routine that balances academics, sports, and recreation. The hostel becomes a vibrant community where students from diverse backgrounds live and learn together.",
+      "image": "/aryan-class.webp",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Enquire about hostel admissions",
+          "href": "/contact"
+        }
+      ],
+      "tone": "white"
+    },
+    {
+      "type": "checklist",
+      "eyebrow": "",
+      "heading": "Hostel facilities",
+      "intro": "",
+      "tone": "mist",
+      "items": [
+        "Comfortable and well-ventilated dormitories",
+        "Nutritious, hygienic, and purely vegetarian meals",
+        "Supervised study hours by resident teachers",
+        "24/7 medical assistance and regular health checkups",
+        "Round-the-clock security with CCTV surveillance"
+      ]
+    }
+  ],
+  "hi": {
+    "title": "छात्रावास जीवन",
+    "eyebrow": "आवासीय",
+    "intro": "घर से दूर एक सुरक्षित, स्नेहपूर्ण और अनुशासित घर।",
+    "blocks": [
+      {
+        "type": "text",
+        "eyebrow": "आवासीय",
+        "heading": "घर से दूर एक घर",
+        "body": "ज्ञान निकेतन कक्षा I से XII तक के विद्यार्थियों के लिए उत्कृष्ट छात्रावास सुविधा देता है। हमारा आवासीय कार्यक्रम विद्यार्थियों में आत्मनिर्भरता, अनुशासन और सामुदायिक भावना विकसित करता है।\n\nअनुभवी वार्डन और आवासीय कर्मचारियों के मार्गदर्शन में विद्यार्थी एक व्यवस्थित दिनचर्या अपनाते हैं जिसमें पढ़ाई, खेल और मनोरंजन का संतुलन होता है। छात्रावास एक जीवंत समुदाय बन जाता है जहाँ अलग-अलग पृष्ठभूमि के विद्यार्थी साथ रहते और सीखते हैं।",
+        "image": "/aryan-class.webp",
+        "imageSide": "right",
+        "buttons": [
+          {
+            "label": "छात्रावास प्रवेश के बारे में पूछें",
+            "href": "/contact"
+          }
+        ],
+        "tone": "white"
+      },
+      {
+        "type": "checklist",
+        "eyebrow": "",
+        "heading": "छात्रावास सुविधा",
+        "intro": "",
+        "tone": "mist",
+        "items": [
+          "आरामदायक और हवादार शयनकक्ष",
+          "पौष्टिक, स्वच्छ और शुद्ध शाकाहारी भोजन",
+          "आवासीय शिक्षकों द्वारा पर्यवेक्षित अध्ययन",
+          "24/7 चिकित्सा सहायता और नियमित स्वास्थ्य जाँच",
+          "CCTV निगरानी के साथ चौबीसों घंटे सुरक्षा"
+        ]
+      }
+    ]
+  }
+}

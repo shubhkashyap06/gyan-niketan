@@ -1,0 +1,201 @@
+{
+  "albums": [
+    {
+      "id": "foundation-day-2026",
+      "title": "41st Foundation Day",
+      "date": "2026-02-13",
+      "cover": "/images/campus/foundation-day-dance.webp",
+      "images": [
+        {
+          "src": "/images/campus/foundation-day-dance.webp",
+          "caption": "A dance performance at the 41st Foundation Day celebration"
+        },
+        {
+          "src": "/images/campus/foundation-day-lamp.webp",
+          "caption": "Lighting the lamp to open the celebration"
+        },
+        {
+          "src": "/images/campus/foundation-day-awards.webp",
+          "caption": "Students honoured with GNAA awards"
+        }
+      ]
+    },
+    {
+      "id": "our-campus",
+      "title": "Our Campus",
+      "date": "2026-12-04",
+      "cover": "/images/campus/main-building.webp",
+      "images": [
+        {
+          "src": "/images/campus/main-building.webp",
+          "caption": "The main building"
+        },
+        {
+          "src": "/images/campus/courtyard.webp",
+          "caption": "The courtyard and shrine"
+        },
+        {
+          "src": "/images/campus/entrance-walk.webp",
+          "caption": "The tree-lined walk inside the campus"
+        },
+        {
+          "src": "/images/campus/corridor.webp",
+          "caption": "A colourful classroom corridor"
+        },
+        {
+          "src": "/images/campus/school-bus.webp",
+          "caption": "A school bus at the main gate"
+        },
+        {
+          "src": "/images/campus/school-bus-side.webp",
+          "caption": "Gyan Niketan school bus"
+        }
+      ]
+    },
+    {
+      "id": "morning-assembly",
+      "title": "Morning Assembly",
+      "date": "2026-12-04",
+      "cover": "/images/campus/assembly-wide.webp",
+      "images": [
+        {
+          "src": "/images/campus/assembly-wide.webp",
+          "caption": "The whole school at morning assembly"
+        },
+        {
+          "src": "/images/campus/assembly-1.webp",
+          "caption": "Morning prayer"
+        },
+        {
+          "src": "/images/campus/assembly-2.webp",
+          "caption": "Starting the day together"
+        },
+        {
+          "src": "/images/campus/assembly-3.webp",
+          "caption": "Students and teachers at prayer"
+        },
+        {
+          "src": "/images/campus/assembly-prayer.webp",
+          "caption": "A quiet moment of prayer"
+        }
+      ]
+    },
+    {
+      "id": "early-years",
+      "title": "Early Years: UKG",
+      "date": "2026-12-04",
+      "cover": "/images/campus/ukg-class.webp",
+      "images": [
+        {
+          "src": "/images/campus/ukg-class.webp",
+          "caption": "Our UKG classroom"
+        },
+        {
+          "src": "/images/campus/ukg-teacher.webp",
+          "caption": "A colourful, cheerful room for our youngest learners"
+        },
+        {
+          "src": "/images/campus/ukg-class-2.webp",
+          "caption": "Every child gets attention"
+        },
+        {
+          "src": "/images/campus/ukg-class-3.webp",
+          "caption": "\"Hands of Future\" — the class display"
+        },
+        {
+          "src": "/images/campus/ukg-children.webp",
+          "caption": "Ready to learn"
+        }
+      ]
+    },
+    {
+      "id": "senior-classes",
+      "title": "Senior Classes",
+      "date": "2026-12-04",
+      "cover": "/images/campus/senior-class.webp",
+      "images": [
+        {
+          "src": "/images/campus/senior-class.webp",
+          "caption": "A senior class lesson"
+        },
+        {
+          "src": "/images/campus/senior-class-2.webp",
+          "caption": "Discussion in class"
+        },
+        {
+          "src": "/images/campus/senior-class-3.webp",
+          "caption": "Senior students with their teacher"
+        }
+      ]
+    },
+    {
+      "id": "stem-lab",
+      "title": "Robotics, AI & STEM Lab",
+      "date": "2026-12-04",
+      "cover": "/images/campus/stem-3d-printer.webp",
+      "images": [
+        {
+          "src": "/images/campus/stem-3d-printer.webp",
+          "caption": "Watching the 3D printer at work"
+        },
+        {
+          "src": "/images/campus/stem-ai-lab.webp",
+          "caption": "Coding and AI in the STEM lab"
+        },
+        {
+          "src": "/images/campus/stem-smart-panel.webp",
+          "caption": "Lessons on the interactive panel"
+        },
+        {
+          "src": "/images/campus/stem-3d-printing-class.webp",
+          "caption": "Learning how 3D printing works"
+        }
+      ]
+    },
+    {
+      "id": "classrooms",
+      "title": "Classrooms & Labs",
+      "date": "2026-01-01",
+      "cover": "/3.webp",
+      "images": [
+        {
+          "src": "/3.webp",
+          "caption": "Our STEM and robotics lab"
+        },
+        {
+          "src": "/smart.webp",
+          "caption": "Smart classroom session"
+        },
+        {
+          "src": "/aryan-class.webp",
+          "caption": "Senior students in class"
+        },
+        {
+          "src": "/books.webp",
+          "caption": "The school library"
+        }
+      ]
+    },
+    {
+      "id": "school-life",
+      "title": "School Life",
+      "date": "2026-01-01",
+      "cover": "/gy.webp",
+      "images": [
+        {
+          "src": "/gy.webp",
+          "caption": "Students on parade"
+        },
+        {
+          "src": "/art.webp",
+          "caption": "Art and craft activity"
+        },
+        {
+          "src": "/toppers.jpeg",
+          "caption": "Our achievers"
+        }
+      ]
+    }
+  ],
+  "videos": []
+}

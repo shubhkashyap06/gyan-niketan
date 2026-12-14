@@ -1,0 +1,30 @@
+{
+  "intro": "AC buses with GPS tracking cover major Patna routes, so parents always know where the bus is.",
+  "annualFee": "₹15,000 per year",
+  "features": [
+    "GPS-tracked buses",
+    "Air-conditioned fleet",
+    "Trained drivers and attendants"
+  ],
+  "routes": [
+    {
+      "name": "Bailey Road",
+      "stops": [],
+      "note": "",
+      "fee": 0
+    },
+    {
+      "name": "Boring Road",
+      "stops": [],
+      "note": "",
+      "fee": 0
+    },
+    {
+      "name": "Danapur",
+      "stops": [],
+      "note": "",
+      "fee": 0
+    }
+  ],
+  "contactNote": "For stops, timings and transport fees on your route, please call the school office."
+}

@@ -1,0 +1,323 @@
+{
+  "slug": "academics",
+  "title": "Academics",
+  "seoTitle": "Academics — Gyan Niketan School, Patna",
+  "seoDescription": "Explore academic programs at Gyan Niketan School. CBSE curriculum from Kindergarten to Class XII with Science, Commerce, Humanities and Vocational streams.",
+  "hero": {
+    "eyebrow": "CBSE · Nursery to XII",
+    "intro": "World-class CBSE education from Kindergarten to Senior Secondary — shaping minds and futures.",
+    "color": "green"
+  },
+  "showInFooter": false,
+  "blocks": [
+    {
+      "type": "rows",
+      "eyebrow": "Programmes",
+      "heading": "Academic programmes",
+      "intro": "Comprehensive education tailored to each stage of a child's development.",
+      "items": [
+        {
+          "id": "preschool",
+          "title": "Kindergarten",
+          "subtitle": "Nursery – LKG – UKG",
+          "text": "Play-based learning, language development, motor skills, and social interaction.",
+          "image": "/images/campus/ukg-class.webp"
+        },
+        {
+          "id": "primary",
+          "title": "Primary School",
+          "subtitle": "Classes I – V",
+          "text": "Core literacy, numeracy, EVS, and arts through activity-based, experiential learning.",
+          "image": "/smart.webp"
+        },
+        {
+          "id": "middle",
+          "title": "Middle School",
+          "subtitle": "Classes VI – VIII",
+          "text": "Subject specialization, STEM lab work, critical thinking, and leadership activities.",
+          "image": "/images/campus/stem-ai-lab.webp"
+        },
+        {
+          "id": "secondary",
+          "title": "Secondary",
+          "subtitle": "Classes IX – X",
+          "text": "CBSE board preparation, comprehensive coverage, and exam-readiness training.",
+          "image": "/images/campus/senior-class-3.webp"
+        },
+        {
+          "id": "senior",
+          "title": "Senior Secondary",
+          "subtitle": "Classes XI – XII",
+          "text": "Stream-specific depth, competitive exam coaching, and career guidance.",
+          "image": "/images/campus/senior-class.webp"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Senior Secondary",
+      "heading": "Streams available (XI – XII)",
+      "intro": "",
+      "style": "colour",
+      "columns": "4",
+      "tone": "mist",
+      "items": [
+        {
+          "title": "Science (PCM)",
+          "subtitle": "",
+          "text": "Physics, Chemistry, Mathematics for engineering & technology aspirants. JEE preparation integrated.",
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Science (PCB)",
+          "subtitle": "",
+          "text": "Physics, Chemistry, Biology for medical aspirants. NEET preparation integrated.",
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Commerce",
+          "subtitle": "",
+          "text": "Accountancy, Business Studies, Economics for future business leaders and CAs.",
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Humanities",
+          "subtitle": "",
+          "text": "History, Geography, Political Science, Economics for UPSC, civil services, and social sciences.",
+          "image": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Excellence",
+      "heading": "Academic highlights",
+      "intro": "",
+      "style": "plain",
+      "columns": "3",
+      "tone": "white",
+      "items": [
+        {
+          "title": "98% board results",
+          "subtitle": "",
+          "text": "Consistently outstanding CBSE board exam performance with multiple distinction holders each year.",
+          "image": "",
+          "link": "/results"
+        },
+        {
+          "title": "STEM & Robotics",
+          "subtitle": "",
+          "text": "Dedicated STEM lab with robotics, coding, and AI programs to build 21st-century skills.",
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Rich library",
+          "subtitle": "",
+          "text": "2,600+ books, journals, and digital resources for research and self-directed learning.",
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Bihar state toppers",
+          "subtitle": "",
+          "text": "Our students consistently rank among the top scorers in Bihar CBSE board examinations.",
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Expert faculty",
+          "subtitle": "",
+          "text": "120+ qualified educators including Ph.D. holders and NET-qualified professionals.",
+          "image": "",
+          "link": "/faculty"
+        },
+        {
+          "title": "Science labs",
+          "subtitle": "",
+          "text": "Separate fully-equipped Physics, Chemistry, Biology, and Computer labs for hands-on learning.",
+          "image": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to start your academic journey?",
+      "text": "Join Gyan Niketan and experience education that transforms lives.",
+      "buttons": [
+        {
+          "label": "Apply now",
+          "href": "/admissions"
+        },
+        {
+          "label": "Ask a question",
+          "href": "/contact"
+        }
+      ],
+      "color": "yellow"
+    }
+  ],
+  "hi": {
+    "title": "शिक्षा",
+    "eyebrow": "CBSE · नर्सरी से XII",
+    "intro": "किंडरगार्टन से वरिष्ठ माध्यमिक तक विश्वस्तरीय CBSE शिक्षा — सोच और भविष्य को आकार देती हुई।",
+    "blocks": [
+      {
+        "type": "rows",
+        "eyebrow": "कार्यक्रम",
+        "heading": "शैक्षणिक कार्यक्रम",
+        "intro": "बच्चे के विकास के हर चरण के अनुरूप संपूर्ण शिक्षा।",
+        "items": [
+          {
+            "id": "preschool",
+            "title": "किंडरगार्टन",
+            "subtitle": "नर्सरी – LKG – UKG",
+            "text": "खेल-आधारित शिक्षा, भाषा विकास, गतिक कौशल और सामाजिक मेलजोल।",
+            "image": "/images/campus/ukg-class.webp"
+          },
+          {
+            "id": "primary",
+            "title": "प्राथमिक विद्यालय",
+            "subtitle": "कक्षा I – V",
+            "text": "गतिविधि-आधारित, अनुभवात्मक शिक्षा के माध्यम से भाषा, गणित, पर्यावरण अध्ययन और कला।",
+            "image": "/smart.webp"
+          },
+          {
+            "id": "middle",
+            "title": "मध्य विद्यालय",
+            "subtitle": "कक्षा VI – VIII",
+            "text": "विषय विशेषज्ञता, STEM प्रयोगशाला कार्य, तार्किक सोच और नेतृत्व गतिविधियाँ।",
+            "image": "/images/campus/stem-ai-lab.webp"
+          },
+          {
+            "id": "secondary",
+            "title": "माध्यमिक",
+            "subtitle": "कक्षा IX – X",
+            "text": "CBSE बोर्ड की तैयारी, संपूर्ण पाठ्यक्रम और परीक्षा की तैयारी।",
+            "image": "/images/campus/senior-class-3.webp"
+          },
+          {
+            "id": "senior",
+            "title": "वरिष्ठ माध्यमिक",
+            "subtitle": "कक्षा XI – XII",
+            "text": "संकाय-विशेष गहराई, प्रतियोगी परीक्षा की तैयारी और करियर मार्गदर्शन।",
+            "image": "/images/campus/senior-class.webp"
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "eyebrow": "वरिष्ठ माध्यमिक",
+        "heading": "उपलब्ध संकाय (XI – XII)",
+        "intro": "",
+        "style": "colour",
+        "columns": "4",
+        "tone": "mist",
+        "items": [
+          {
+            "title": "विज्ञान (PCM)",
+            "subtitle": "",
+            "text": "इंजीनियरिंग और तकनीक के इच्छुक विद्यार्थियों के लिए भौतिकी, रसायन, गणित। JEE की तैयारी साथ में।",
+            "image": "",
+            "link": ""
+          },
+          {
+            "title": "विज्ञान (PCB)",
+            "subtitle": "",
+            "text": "चिकित्सा के इच्छुक विद्यार्थियों के लिए भौतिकी, रसायन, जीव विज्ञान। NEET की तैयारी साथ में।",
+            "image": "",
+            "link": ""
+          },
+          {
+            "title": "वाणिज्य",
+            "subtitle": "",
+            "text": "भावी व्यवसायियों और CA के लिए लेखाशास्त्र, व्यवसाय अध्ययन, अर्थशास्त्र।",
+            "image": "",
+            "link": ""
+          },
+          {
+            "title": "मानविकी",
+            "subtitle": "",
+            "text": "UPSC, सिविल सेवा और सामाजिक विज्ञान के लिए इतिहास, भूगोल, राजनीति विज्ञान, अर्थशास्त्र।",
+            "image": "",
+            "link": ""
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "eyebrow": "उत्कृष्टता",
+        "heading": "शैक्षणिक उपलब्धियाँ",
+        "intro": "",
+        "style": "plain",
+        "columns": "3",
+        "tone": "white",
+        "items": [
+          {
+            "title": "98% बोर्ड परिणाम",
+            "subtitle": "",
+            "text": "हर वर्ष अनेक विशिष्ट अंकों के साथ CBSE बोर्ड परीक्षा में लगातार उत्कृष्ट प्रदर्शन।",
+            "image": "",
+            "link": "/results"
+          },
+          {
+            "title": "STEM और रोबोटिक्स",
+            "subtitle": "",
+            "text": "21वीं सदी के कौशल के लिए रोबोटिक्स, कोडिंग और AI कार्यक्रमों वाली समर्पित STEM प्रयोगशाला।",
+            "image": "",
+            "link": ""
+          },
+          {
+            "title": "समृद्ध पुस्तकालय",
+            "subtitle": "",
+            "text": "शोध और स्व-अध्ययन के लिए 2,600+ पुस्तकें, पत्रिकाएँ और डिजिटल संसाधन।",
+            "image": "",
+            "link": ""
+          },
+          {
+            "title": "बिहार राज्य टॉपर",
+            "subtitle": "",
+            "text": "हमारे विद्यार्थी बिहार में CBSE बोर्ड परीक्षाओं के शीर्ष अंक पाने वालों में लगातार शामिल रहते हैं।",
+            "image": "",
+            "link": ""
+          },
+          {
+            "title": "विशेषज्ञ शिक्षक",
+            "subtitle": "",
+            "text": "Ph.D. धारकों और NET-उत्तीर्ण विशेषज्ञों सहित 120+ योग्य शिक्षक।",
+            "image": "",
+            "link": "/faculty"
+          },
+          {
+            "title": "विज्ञान प्रयोगशालाएँ",
+            "subtitle": "",
+            "text": "व्यावहारिक शिक्षा के लिए भौतिकी, रसायन, जीव विज्ञान और कंप्यूटर की अलग, पूर्ण सुसज्जित प्रयोगशालाएँ।",
+            "image": "",
+            "link": ""
+          }
+        ]
+      },
+      {
+        "type": "cta",
+        "heading": "अपनी शैक्षणिक यात्रा शुरू करने के लिए तैयार हैं?",
+        "text": "ज्ञान निकेतन से जुड़ें और जीवन बदलने वाली शिक्षा का अनुभव करें।",
+        "buttons": [
+          {
+            "label": "अभी आवेदन करें",
+            "href": "/admissions"
+          },
+          {
+            "label": "प्रश्न पूछें",
+            "href": "/contact"
+          }
+        ],
+        "color": "yellow"
+      }
+    ]
+  }
+}
