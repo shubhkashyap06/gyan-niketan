@@ -29,3 +29,6 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# Private handover file with keys (never commit)
+HANDOVER-PRIVATE.md
