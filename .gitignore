@@ -11,6 +11,8 @@ coverage/
 !.env.example
 *-adminsdk-*.json
 service-account*.json
+# Google Cloud key downloads are named <project>-<key id>.json
+gnsp-bc1d4-*.json
 *.pem
 *.key
 
