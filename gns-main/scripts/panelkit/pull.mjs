@@ -123,18 +123,28 @@ const types = new Map((await get(`${base}/types`)).data.map((t) => [t.id, t]));
 const writes = []; // [absolute path, data]
 const folders = []; // [absolute dir, Set of file names to keep]
 
-for (const [typeId, c] of Object.entries(config.types)) {
+for (const typeId of Object.keys(config.types)) {
+  if (!types.has(typeId)) throw new Error(`Content type "${typeId}" is missing in PanelKit (site ${SITE})`);
+}
+// Fetch every section at once (keeps builds fast), then process in a fixed order.
+const fetched = await Promise.all(Object.entries(config.types).map(async ([typeId, c]) => [
+  typeId,
+  c,
+  c.kind === 'single'
+    ? await get(`${base}/single/${encodeURIComponent(typeId)}`, { allow404: true })
+    : await listAll(typeId),
+]));
+
+for (const [typeId, c, result] of fetched) {
   const type = types.get(typeId);
-  if (!type) throw new Error(`Content type "${typeId}" is missing in PanelKit (site ${SITE})`);
 
   if (c.kind === 'single') {
-    const res = await get(`${base}/single/${encodeURIComponent(typeId)}`, { allow404: true });
-    if (!res) { console.warn(`panelkit: "${typeId}" is not published, keeping ${c.file}`); continue; }
-    writes.push([path.join(ROOT, c.file), fromPanelKit(type.fields, clean(res.data))]);
+    if (!result) { console.warn(`panelkit: "${typeId}" is not published, keeping ${c.file}`); continue; }
+    writes.push([path.join(ROOT, c.file), fromPanelKit(type.fields, clean(result.data))]);
     continue;
   }
 
-  const rows = await listAll(typeId);
+  const rows = result;
   if (c.file) {
     const items = rows.map((row) => {
       const data = fromPanelKit(type.fields, clean(row));
@@ -177,4 +187,7 @@ for (const [dir, keep] of folders) {
     }
   }
 }
+// Build marker: the PanelKit live editor polls this to know when a new version is online.
+await mkdir(path.join(ROOT, 'public'), { recursive: true });
+await writeFile(path.join(ROOT, 'public', 'panelkit-build.json'), JSON.stringify({ builtAt: new Date().toISOString() }) + '\n');
 console.log(`panelkit: wrote ${writes.length} content file(s) from site ${SITE}`);

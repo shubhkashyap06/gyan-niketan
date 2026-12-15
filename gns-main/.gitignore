@@ -47,3 +47,4 @@ next-env.d.ts
 # PanelKit: files downloaded at build time, and the one-time export
 /public/uploads/pk/
 /scripts/panelkit/out/
+/public/panelkit-build.json

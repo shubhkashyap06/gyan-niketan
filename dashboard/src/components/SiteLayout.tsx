@@ -170,7 +170,8 @@ export function SiteLayout() {
 
       <main className="lg:pl-[268px]">
         {/* The live editor uses the full width; every other page sits in a readable column. */}
-        <div className={loc.pathname.endsWith("/live") ? "w-full" : "mx-auto w-full max-w-[1060px] px-5 pb-28 pt-8 sm:px-8 lg:pt-10"}>
+        {/* Trailing slash allowed: sites that host the dashboard on a sub-path often add one. */}
+        <div className={/\/live\/?$/.test(loc.pathname) ? "w-full" : "mx-auto w-full max-w-[1060px] px-5 pb-28 pt-8 sm:px-8 lg:pt-10"}>
           {site.data ? (
             <Outlet context={{ site: site.data, siteId, isOwner } satisfies SiteContext} />
           ) : (
