@@ -16,6 +16,7 @@ import Providers from "@/components/Providers";
 import Chrome from "@/components/site/Chrome";
 import AnnouncementBar from "@/components/site/AnnouncementBar";
 import RegisterSW from "@/components/site/RegisterSW";
+import PanelKitBridge from "@/components/site/PanelKitBridge";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import NoticeWatcher from "@/components/site/NoticeWatcher";
@@ -118,6 +119,7 @@ export default function RootLayout({
         <Providers>
           <a href="#main" className="skip-link">Skip to content</a>
           <RegisterSW />
+          <PanelKitBridge />
           <NoticeWatcher />
           <Analytics />
           <SpeedInsights />

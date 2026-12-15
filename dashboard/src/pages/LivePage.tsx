@@ -45,6 +45,8 @@ export function LivePage() {
 
   const [origin, setOrigin] = useState(() => {
     const saved = localStorage.getItem(storeKey);
+    // Dashboard served from the website itself (e.g. example.com/admin): show that same site.
+    if (origins.includes(window.location.origin)) return window.location.origin;
     return saved && origins.includes(saved) ? saved : origins[0] ?? '';
   });
   const [path, setPath] = useState('/');
