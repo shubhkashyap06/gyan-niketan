@@ -1,14 +1,11 @@
 {
   "slug": "activities",
   "title": "Co-Curricular Activities",
-  "seoTitle": "Co-Curricular Activities — Gyan Niketan School, Patna",
-  "seoDescription": "Sports, fine arts, music, dance and robotics at Gyan Niketan School, Patna.",
   "hero": {
     "eyebrow": "Beyond academics",
-    "intro": "Fostering creativity, physical fitness, and holistic development beyond the classroom.",
-    "color": "pink"
+    "color": "pink",
+    "intro": "Fostering creativity, physical fitness, and holistic development beyond the classroom."
   },
-  "showInFooter": false,
   "blocks": [
     {
       "type": "text",
@@ -17,8 +14,8 @@
       "body": "At Gyan Niketan, we believe that education extends far beyond the four walls of a classroom. Our extensive co-curricular programs are designed to discover and hone the hidden talents of our students.\n\nFrom our sprawling multi-discipline sports playground to our dedicated art and music studios, students are encouraged to participate in inter-house competitions, debates, quizzes, and cultural events. This ensures comprehensive physical, emotional, and social growth.",
       "image": "/art.webp",
       "imageSide": "left",
-      "buttons": [],
-      "tone": "white"
+      "tone": "white",
+      "buttons": []
     },
     {
       "type": "cards",
@@ -63,6 +60,7 @@
       "type": "cta",
       "heading": "See it in action",
       "text": "Photos from competitions, celebrations and everyday school life.",
+      "color": "green",
       "buttons": [
         {
           "label": "Gallery",
@@ -72,10 +70,12 @@
           "label": "A day at Gyan Niketan",
           "href": "/a-day-at-gyan-niketan"
         }
-      ],
-      "color": "green"
+      ]
     }
   ],
+  "seoTitle": "Co-Curricular Activities — Gyan Niketan School, Patna",
+  "seoDescription": "Sports, fine arts, music, dance and robotics at Gyan Niketan School, Patna.",
+  "showInFooter": false,
   "hi": {
     "title": "सह-पाठ्यक्रम गतिविधियाँ",
     "eyebrow": "पढ़ाई से आगे",
@@ -88,8 +88,8 @@
         "body": "ज्ञान निकेतन में हम मानते हैं कि शिक्षा कक्षा की चार दीवारों से कहीं आगे जाती है। हमारे व्यापक सह-पाठ्यक्रम कार्यक्रम विद्यार्थियों की छिपी प्रतिभाओं को खोजने और निखारने के लिए बनाए गए हैं।\n\nविशाल खेल मैदान से लेकर कला और संगीत कक्षों तक, विद्यार्थियों को अंतर-सदन प्रतियोगिताओं, वाद-विवाद, प्रश्नोत्तरी और सांस्कृतिक कार्यक्रमों में भाग लेने के लिए प्रोत्साहित किया जाता है। इससे संपूर्ण शारीरिक, भावनात्मक और सामाजिक विकास होता है।",
         "image": "/art.webp",
         "imageSide": "left",
-        "buttons": [],
-        "tone": "white"
+        "tone": "white",
+        "buttons": []
       },
       {
         "type": "cards",
@@ -134,6 +134,7 @@
         "type": "cta",
         "heading": "देखिए कैसे होता है",
         "text": "प्रतियोगिताओं, उत्सवों और रोज़मर्रा के विद्यालय जीवन की तस्वीरें।",
+        "color": "green",
         "buttons": [
           {
             "label": "गैलरी",
@@ -143,8 +144,7 @@
             "label": "ज्ञान निकेतन में एक दिन",
             "href": "/a-day-at-gyan-niketan"
           }
-        ],
-        "color": "green"
+        ]
       }
     ]
   }

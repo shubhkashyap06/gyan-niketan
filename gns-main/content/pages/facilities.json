@@ -1,14 +1,11 @@
 {
   "slug": "facilities",
   "title": "Facilities",
-  "seoTitle": "Facilities — Gyan Niketan School, Patna",
-  "seoDescription": "Explore facilities at Gyan Niketan School Patna — smart classrooms, science labs, robotics, library, sports complex, hostel, and more.",
   "hero": {
     "eyebrow": "Infrastructure",
-    "intro": "State-of-the-art infrastructure designed to support holistic development and academic excellence.",
-    "color": "yellow"
+    "color": "yellow",
+    "intro": "State-of-the-art infrastructure designed to support holistic development and academic excellence."
   },
-  "showInFooter": false,
   "blocks": [
     {
       "type": "cards",
@@ -88,6 +85,7 @@
       "type": "cta",
       "heading": "Experience it in person",
       "text": "Schedule a campus visit and see our facilities for yourself.",
+      "color": "blue",
       "buttons": [
         {
           "label": "Book a visit",
@@ -97,10 +95,12 @@
           "label": "Take the campus tour",
           "href": "/campus-tour"
         }
-      ],
-      "color": "blue"
+      ]
     }
   ],
+  "seoTitle": "Facilities — Gyan Niketan School, Patna",
+  "seoDescription": "Explore facilities at Gyan Niketan School Patna — smart classrooms, science labs, robotics, library, sports complex, hostel, and more.",
+  "showInFooter": false,
   "hi": {
     "title": "सुविधाएँ",
     "eyebrow": "आधारभूत संरचना",
@@ -184,6 +184,7 @@
         "type": "cta",
         "heading": "स्वयं आकर अनुभव करें",
         "text": "परिसर भ्रमण तय करें और हमारी सुविधाएँ स्वयं देखें।",
+        "color": "blue",
         "buttons": [
           {
             "label": "भ्रमण बुक करें",
@@ -193,8 +194,7 @@
             "label": "कैंपस टूर देखें",
             "href": "/campus-tour"
           }
-        ],
-        "color": "blue"
+        ]
       }
     ]
   }

@@ -276,68 +276,68 @@
       "color": "yellow"
     }
   ],
-  "cta": {
-    "heading": "Begin Your Child’s Journey With Us",
-    "headingHi": "अपने बच्चे की यात्रा हमारे साथ शुरू करें",
-    "text": "Speak to our admissions team, visit the campus, and see why families have trusted Gyan Niketan for four decades.",
-    "textHi": "हमारी प्रवेश टीम से बात करें, परिसर देखें, और जानें कि चार दशकों से परिवार ज्ञान निकेतन पर क्यों भरोसा करते हैं।"
-  },
   "facts": [
     {
       "value": 1986,
       "suffix": "",
       "label": "Year of founding",
-      "plain": true,
-      "labelHi": "स्थापना वर्ष"
+      "labelHi": "स्थापना वर्ष",
+      "plain": true
     },
     {
       "value": 40,
       "suffix": "+",
       "label": "Years of legacy",
-      "plain": false,
-      "labelHi": "वर्षों की विरासत"
+      "labelHi": "वर्षों की विरासत",
+      "plain": false
     },
     {
       "value": 5000,
       "suffix": "+",
       "label": "GYANOBA alumni worldwide",
-      "plain": false,
-      "labelHi": "दुनिया भर में GYANOBA पूर्व छात्र"
+      "labelHi": "दुनिया भर में GYANOBA पूर्व छात्र",
+      "plain": false
     },
     {
       "value": 120,
       "suffix": "+",
       "label": "Qualified educators",
-      "plain": false,
-      "labelHi": "योग्य शिक्षक"
+      "labelHi": "योग्य शिक्षक",
+      "plain": false
     },
     {
       "value": 2600,
       "suffix": "+",
       "label": "Books in our library",
-      "plain": false,
-      "labelHi": "पुस्तकालय में पुस्तकें"
+      "labelHi": "पुस्तकालय में पुस्तकें",
+      "plain": false
     },
     {
       "value": 98,
       "suffix": "%",
       "label": "Board exam pass rate",
-      "plain": false,
-      "labelHi": "बोर्ड परीक्षा उत्तीर्ण दर"
+      "labelHi": "बोर्ड परीक्षा उत्तीर्ण दर",
+      "plain": false
     },
     {
       "value": 5,
       "suffix": "",
       "label": "Acre campus",
-      "plain": false,
-      "labelHi": "एकड़ परिसर"
+      "labelHi": "एकड़ परिसर",
+      "plain": false
     },
     {
       "value": 1990,
       "suffix": "",
       "label": "First CBSE board batch",
-      "plain": true,
-      "labelHi": "पहला CBSE बोर्ड बैच"
+      "labelHi": "पहला CBSE बोर्ड बैच",
+      "plain": true
     }
-  ]
+  ],
+  "cta": {
+    "heading": "Begin Your Child’s Journey With Us",
+    "headingHi": "अपने बच्चे की यात्रा हमारे साथ शुरू करें",
+    "text": "Speak to our admissions team, visit the campus, and see why families have trusted Gyan Niketan for four decades.",
+    "textHi": "हमारी प्रवेश टीम से बात करें, परिसर देखें, और जानें कि चार दशकों से परिवार ज्ञान निकेतन पर क्यों भरोसा करते हैं।"
+  }
 }

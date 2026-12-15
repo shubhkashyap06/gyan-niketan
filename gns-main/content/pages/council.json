@@ -1,14 +1,11 @@
 {
   "slug": "council",
   "title": "Student Council",
-  "seoTitle": "Student Council — Gyan Niketan School, Patna",
-  "seoDescription": "The Gyan Niketan Student Council — student representatives and house captains.",
   "hero": {
     "eyebrow": "Leadership",
-    "intro": "Fostering leadership, responsibility, and discipline among students.",
-    "color": "coral"
+    "color": "coral",
+    "intro": "Fostering leadership, responsibility, and discipline among students."
   },
-  "showInFooter": false,
   "blocks": [
     {
       "type": "people",
@@ -74,5 +71,8 @@
         }
       ]
     }
-  ]
+  ],
+  "seoTitle": "Student Council — Gyan Niketan School, Patna",
+  "seoDescription": "The Gyan Niketan Student Council — student representatives and house captains.",
+  "showInFooter": false
 }

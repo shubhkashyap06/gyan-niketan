@@ -1,14 +1,11 @@
 {
   "slug": "desk-messages",
   "title": "Desk Messages",
-  "seoTitle": "Desk Messages — Gyan Niketan School, Patna",
-  "seoDescription": "Messages from the leadership and administration of Gyan Niketan School.",
   "hero": {
     "eyebrow": "From our leadership",
-    "intro": "Words of wisdom and vision from our leadership.",
-    "color": "green"
+    "color": "green",
+    "intro": "Words of wisdom and vision from our leadership."
   },
-  "showInFooter": false,
   "blocks": [
     {
       "type": "quote",
@@ -32,5 +29,8 @@
       "text": "",
       "color": "yellow"
     }
-  ]
+  ],
+  "seoTitle": "Desk Messages — Gyan Niketan School, Patna",
+  "seoDescription": "Messages from the leadership and administration of Gyan Niketan School.",
+  "showInFooter": false
 }

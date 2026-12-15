@@ -1,14 +1,11 @@
 {
   "slug": "careers",
   "title": "Careers",
-  "seoTitle": "Careers — Gyan Niketan School, Patna",
-  "seoDescription": "Current teaching and staff openings at Gyan Niketan School, Patna. Apply online.",
   "hero": {
     "eyebrow": "Work with us",
-    "intro": "Join our team of dedicated educators and professionals.",
-    "color": "navy"
+    "color": "navy",
+    "intro": "Join our team of dedicated educators and professionals."
   },
-  "showInFooter": false,
   "blocks": [
     {
       "type": "text",
@@ -17,8 +14,8 @@
       "body": "We are always looking for passionate, qualified, and dedicated individuals to join our academic and administrative staff. If you have a commitment to educational excellence and student development, we invite you to apply.",
       "image": "",
       "imageSide": "right",
-      "buttons": [],
-      "tone": "white"
+      "tone": "white",
+      "buttons": []
     },
     {
       "type": "cards",
@@ -65,5 +62,8 @@
       "text": "Tell us about yourself and the position you are applying for.",
       "variant": "careers"
     }
-  ]
+  ],
+  "seoTitle": "Careers — Gyan Niketan School, Patna",
+  "seoDescription": "Current teaching and staff openings at Gyan Niketan School, Patna. Apply online.",
+  "showInFooter": false
 }

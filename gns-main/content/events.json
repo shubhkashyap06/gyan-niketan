@@ -1,38 +1,38 @@
 [
   {
     "id": "annual-day-2026",
-    "date": "2026-03-20",
     "title": "Annual Day Celebration",
-    "desc": "Join us for our grand Annual Day celebration featuring cultural performances by students across all grades.",
-    "type": "Event"
+    "date": "2026-03-20",
+    "type": "Event",
+    "desc": "Join us for our grand Annual Day celebration featuring cultural performances by students across all grades."
   },
   {
     "id": "science-exhibition-2026",
-    "date": "2026-04-10",
     "title": "Science Exhibition",
-    "desc": "Students showcase their innovative projects and experiments in our annual Science & Technology Exhibition.",
-    "type": "Academic"
+    "date": "2026-04-10",
+    "type": "Academic",
+    "desc": "Students showcase their innovative projects and experiments in our annual Science & Technology Exhibition."
   },
   {
     "id": "sports-meet-2026",
-    "date": "2026-05-05",
     "title": "Sports Meet",
-    "desc": "The inter-house sports competition focusing on track, field, and team sports.",
-    "type": "Sports"
+    "date": "2026-05-05",
+    "type": "Sports",
+    "desc": "The inter-house sports competition focusing on track, field, and team sports."
   },
   {
     "id": "new-session-2026",
-    "date": "2026-06-15",
     "title": "New Academic Session Begins",
-    "desc": "Welcoming students for the 2026-27 academic year with an orientation program.",
-    "type": "Notice"
+    "date": "2026-06-15",
+    "type": "Notice",
+    "desc": "Welcoming students for the 2026-27 academic year with an orientation program."
   },
   {
     "id": "foundation-day-2026",
-    "date": "2026-02-13",
     "title": "41st Foundation Day Celebration",
-    "desc": "Gyan Niketan celebrated its 41st Foundation Day with the lighting of the lamp, cultural performances by our students and awards from the Gyan Niketan Alumni Association (GNAA) for outstanding students. The celebration was dedicated to Padma Shree Acharya Kishore Kunal.",
+    "date": "2026-02-13",
     "type": "Event",
+    "desc": "Gyan Niketan celebrated its 41st Foundation Day with the lighting of the lamp, cultural performances by our students and awards from the Gyan Niketan Alumni Association (GNAA) for outstanding students. The celebration was dedicated to Padma Shree Acharya Kishore Kunal.",
     "image": "/images/campus/foundation-day-lamp.webp"
   }
 ]

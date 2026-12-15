@@ -1,14 +1,11 @@
 {
   "slug": "faculty",
   "title": "Our Faculty",
-  "seoTitle": "Our Faculty — Gyan Niketan School, Patna",
-  "seoDescription": "Meet the departments and 120+ educators of Gyan Niketan School, Patna.",
   "hero": {
     "eyebrow": "Educators",
-    "intro": "Dedicated educators committed to nurturing minds and inspiring excellence.",
-    "color": "blue"
+    "color": "blue",
+    "intro": "Dedicated educators committed to nurturing minds and inspiring excellence."
   },
-  "showInFooter": false,
   "blocks": [
     {
       "type": "cards",
@@ -67,13 +64,16 @@
       "type": "cta",
       "heading": "Teach with us",
       "text": "We are always looking for passionate educators.",
+      "color": "green",
       "buttons": [
         {
           "label": "Current openings",
           "href": "/careers"
         }
-      ],
-      "color": "green"
+      ]
     }
-  ]
+  ],
+  "seoTitle": "Our Faculty — Gyan Niketan School, Patna",
+  "seoDescription": "Meet the departments and 120+ educators of Gyan Niketan School, Patna.",
+  "showInFooter": false
 }

@@ -1,14 +1,11 @@
 {
   "slug": "academics",
   "title": "Academics",
-  "seoTitle": "Academics — Gyan Niketan School, Patna",
-  "seoDescription": "Explore academic programs at Gyan Niketan School. CBSE curriculum from Kindergarten to Class XII with Science, Commerce, Humanities and Vocational streams.",
   "hero": {
     "eyebrow": "CBSE · Nursery to XII",
-    "intro": "World-class CBSE education from Kindergarten to Senior Secondary — shaping minds and futures.",
-    "color": "green"
+    "color": "green",
+    "intro": "World-class CBSE education from Kindergarten to Senior Secondary — shaping minds and futures."
   },
-  "showInFooter": false,
   "blocks": [
     {
       "type": "rows",
@@ -17,39 +14,39 @@
       "intro": "Comprehensive education tailored to each stage of a child's development.",
       "items": [
         {
-          "id": "preschool",
           "title": "Kindergarten",
           "subtitle": "Nursery – LKG – UKG",
           "text": "Play-based learning, language development, motor skills, and social interaction.",
-          "image": "/images/campus/ukg-class.webp"
+          "image": "/images/campus/ukg-class.webp",
+          "id": "preschool"
         },
         {
-          "id": "primary",
           "title": "Primary School",
           "subtitle": "Classes I – V",
           "text": "Core literacy, numeracy, EVS, and arts through activity-based, experiential learning.",
-          "image": "/smart.webp"
+          "image": "/smart.webp",
+          "id": "primary"
         },
         {
-          "id": "middle",
           "title": "Middle School",
           "subtitle": "Classes VI – VIII",
           "text": "Subject specialization, STEM lab work, critical thinking, and leadership activities.",
-          "image": "/images/campus/stem-ai-lab.webp"
+          "image": "/images/campus/stem-ai-lab.webp",
+          "id": "middle"
         },
         {
-          "id": "secondary",
           "title": "Secondary",
           "subtitle": "Classes IX – X",
           "text": "CBSE board preparation, comprehensive coverage, and exam-readiness training.",
-          "image": "/images/campus/senior-class-3.webp"
+          "image": "/images/campus/senior-class-3.webp",
+          "id": "secondary"
         },
         {
-          "id": "senior",
           "title": "Senior Secondary",
           "subtitle": "Classes XI – XII",
           "text": "Stream-specific depth, competitive exam coaching, and career guidance.",
-          "image": "/images/campus/senior-class.webp"
+          "image": "/images/campus/senior-class.webp",
+          "id": "senior"
         }
       ]
     },
@@ -149,6 +146,7 @@
       "type": "cta",
       "heading": "Ready to start your academic journey?",
       "text": "Join Gyan Niketan and experience education that transforms lives.",
+      "color": "yellow",
       "buttons": [
         {
           "label": "Apply now",
@@ -158,10 +156,12 @@
           "label": "Ask a question",
           "href": "/contact"
         }
-      ],
-      "color": "yellow"
+      ]
     }
   ],
+  "seoTitle": "Academics — Gyan Niketan School, Patna",
+  "seoDescription": "Explore academic programs at Gyan Niketan School. CBSE curriculum from Kindergarten to Class XII with Science, Commerce, Humanities and Vocational streams.",
+  "showInFooter": false,
   "hi": {
     "title": "शिक्षा",
     "eyebrow": "CBSE · नर्सरी से XII",
@@ -174,39 +174,39 @@
         "intro": "बच्चे के विकास के हर चरण के अनुरूप संपूर्ण शिक्षा।",
         "items": [
           {
-            "id": "preschool",
             "title": "किंडरगार्टन",
             "subtitle": "नर्सरी – LKG – UKG",
             "text": "खेल-आधारित शिक्षा, भाषा विकास, गतिक कौशल और सामाजिक मेलजोल।",
-            "image": "/images/campus/ukg-class.webp"
+            "image": "/images/campus/ukg-class.webp",
+            "id": "preschool"
           },
           {
-            "id": "primary",
             "title": "प्राथमिक विद्यालय",
             "subtitle": "कक्षा I – V",
             "text": "गतिविधि-आधारित, अनुभवात्मक शिक्षा के माध्यम से भाषा, गणित, पर्यावरण अध्ययन और कला।",
-            "image": "/smart.webp"
+            "image": "/smart.webp",
+            "id": "primary"
           },
           {
-            "id": "middle",
             "title": "मध्य विद्यालय",
             "subtitle": "कक्षा VI – VIII",
             "text": "विषय विशेषज्ञता, STEM प्रयोगशाला कार्य, तार्किक सोच और नेतृत्व गतिविधियाँ।",
-            "image": "/images/campus/stem-ai-lab.webp"
+            "image": "/images/campus/stem-ai-lab.webp",
+            "id": "middle"
           },
           {
-            "id": "secondary",
             "title": "माध्यमिक",
             "subtitle": "कक्षा IX – X",
             "text": "CBSE बोर्ड की तैयारी, संपूर्ण पाठ्यक्रम और परीक्षा की तैयारी।",
-            "image": "/images/campus/senior-class-3.webp"
+            "image": "/images/campus/senior-class-3.webp",
+            "id": "secondary"
           },
           {
-            "id": "senior",
             "title": "वरिष्ठ माध्यमिक",
             "subtitle": "कक्षा XI – XII",
             "text": "संकाय-विशेष गहराई, प्रतियोगी परीक्षा की तैयारी और करियर मार्गदर्शन।",
-            "image": "/images/campus/senior-class.webp"
+            "image": "/images/campus/senior-class.webp",
+            "id": "senior"
           }
         ]
       },
@@ -306,6 +306,7 @@
         "type": "cta",
         "heading": "अपनी शैक्षणिक यात्रा शुरू करने के लिए तैयार हैं?",
         "text": "ज्ञान निकेतन से जुड़ें और जीवन बदलने वाली शिक्षा का अनुभव करें।",
+        "color": "yellow",
         "buttons": [
           {
             "label": "अभी आवेदन करें",
@@ -315,8 +316,7 @@
             "label": "प्रश्न पूछें",
             "href": "/contact"
           }
-        ],
-        "color": "yellow"
+        ]
       }
     ]
   }

@@ -1,14 +1,11 @@
 {
   "slug": "mandatory-disclosure",
   "title": "Mandatory Public Disclosure",
-  "seoTitle": "Mandatory Public Disclosure — Gyan Niketan School, Patna",
-  "seoDescription": "CBSE Mandatory Public Disclosure details for Gyan Niketan School, Patna.",
   "hero": {
     "eyebrow": "CBSE",
-    "intro": "In compliance with CBSE guidelines and regulations.",
-    "color": "navy"
+    "color": "navy",
+    "intro": "In compliance with CBSE guidelines and regulations."
   },
-  "showInFooter": false,
   "blocks": [
     {
       "type": "table",
@@ -224,5 +221,8 @@
       ],
       "note": "[View trust members list (PDF)](/docs/cbse/trust-members.pdf)"
     }
-  ]
+  ],
+  "seoTitle": "Mandatory Public Disclosure — Gyan Niketan School, Patna",
+  "seoDescription": "CBSE Mandatory Public Disclosure details for Gyan Niketan School, Patna.",
+  "showInFooter": false
 }
