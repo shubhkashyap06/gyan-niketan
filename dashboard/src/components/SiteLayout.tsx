@@ -2,6 +2,7 @@ import {
   Activity, AppWindow, Blocks, Check, ChevronsUpDown, FileText, Globe, Home, Image, LayoutGrid, Menu as MenuIcon, Plug, Plus, Rows3, Settings, Users, X,
 } from 'lucide-react';
 import { useEffect, useState, type ReactNode } from 'react';
+import { DEVELOPER_TOOLS } from '@/lib/features';
 import { NavLink, Outlet, useLocation, useNavigate, useOutletContext, useParams } from 'react-router-dom';
 import { errorMessage } from '@/lib/api';
 import { useMe, useSite, useSites, useTypes } from '@/lib/queries';
@@ -129,13 +130,16 @@ export function SiteLayout() {
           <NavItem to={`${base}/media`} icon={<Image />}>Media</NavItem>
           <NavItem to={`${base}/team`} icon={<Users />}>Team</NavItem>
           <NavItem to={`${base}/activity`} icon={<Activity />}>Activity</NavItem>
+          {!DEVELOPER_TOOLS && isOwner && <NavItem to={`${base}/settings`} icon={<Settings />}>Settings</NavItem>}
         </NavGroup>
 
-        <NavGroup label="Developer">
-          <NavItem to={`${base}/connect`} icon={<Plug />}>Connect website</NavItem>
-          {isOwner && <NavItem to={`${base}/schema`} icon={<Blocks />}>Content model</NavItem>}
-          {isOwner && <NavItem to={`${base}/settings`} icon={<Settings />}>Settings</NavItem>}
-        </NavGroup>
+        {DEVELOPER_TOOLS && (
+          <NavGroup label="Developer">
+            <NavItem to={`${base}/connect`} icon={<Plug />}>Connect website</NavItem>
+            {isOwner && <NavItem to={`${base}/schema`} icon={<Blocks />}>Content model</NavItem>}
+            {isOwner && <NavItem to={`${base}/settings`} icon={<Settings />}>Settings</NavItem>}
+          </NavGroup>
+        )}
       </div>
 
       <div className="mt-2 border-t border-line/[0.07] pt-2">

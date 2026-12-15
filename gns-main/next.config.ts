@@ -7,6 +7,13 @@ import type { NextConfig } from "next";
 const ADMIN_ORIGIN = (process.env.PANELKIT_DASHBOARD_ORIGIN ?? "https://gnsp-bc1d4.web.app").replace(/\/+$/, "");
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    // The old built-in /admin editor is retired: content is edited in PanelKit at /gyanadmin.
+    return [
+      { source: "/admin", destination: "/gyanadmin/", permanent: false },
+      { source: "/admin/:path*", destination: "/gyanadmin/", permanent: false },
+    ];
+  },
   async rewrites() {
     return [
       // trailingSlash is on: page URLs end in "/", file URLs (assets/x.js) don't.

@@ -12,6 +12,7 @@ import { Segmented, Switch } from '@/components/ui/switch';
 import { useEntries, useTypes } from '@/lib/queries';
 import type { ContentType, EntryData } from '@/lib/types';
 import { cn, entryStatus, entryTitle, timeAgo } from '@/lib/utils';
+import { DEVELOPER_TOOLS } from '@/lib/features';
 import { EntryEditor } from './EntryEditorPage';
 
 type Device = 'desktop' | 'tablet' | 'mobile';
@@ -392,8 +393,10 @@ function Idle({
         </p>
         {connection === 'missing' && (
           <p className="mt-2 text-xs leading-relaxed text-ink-3">
-            Add the embed script from <Link to={`/s/${siteId}/connect`} className="underline underline-offset-2 hover:text-ink">Connect website</Link>.
-            If the page stays blank, your site may block being shown in a frame (X-Frame-Options).
+            {DEVELOPER_TOOLS ? (
+              <>Add the embed script from <Link to={`/s/${siteId}/connect`} className="underline underline-offset-2 hover:text-ink">Connect website</Link>. </>
+            ) : null}
+            If the page stays blank, reload it, or open the admin from your website’s own address.
           </p>
         )}
       </div>
